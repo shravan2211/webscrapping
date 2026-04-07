@@ -13,6 +13,19 @@
 ################################################################################
 
 
+#########################################################################
+# BROAD COMMENTS:
+#
+# A web scraper doesn't signal much bcz
+# 1. With LLMs it is much easy to write it and with `vibe-coding` it does not hold any edge anymore
+# 2. Web Scraping: it relates to data gathering. Without which there can not be an empirical research
+#   but sadly, it does not/can not signal core research abilities--"reasoning" and/or data management which has a higer signal/use
+# 3. Alternatively, web scraping in cojugation with a pipeline though becomes useful. Rather than an elaborate
+#    web scraping code which anyways becomes a data science project in itself, it is useful to start  with 
+#   web scraping and/or data and then to eventually move to a dataset (via a pipeline). This pipeline though 
+#   demonstrates some research abilities/reasoning.
+############################################################################
+
 # ------------------------------------------------------------------------------
 # SECTION 1: LOAD LIBRARIES
 # ------------------------------------------------------------------------------
@@ -32,6 +45,7 @@ library(httr)
 # ------------------------------------------------------------------------------
 
 setwd("C:/Users/hp/cse Dropbox/Shravan  MK/webscrappedfile")
+@a: use relative positions
 
 
 # ------------------------------------------------------------------------------
@@ -113,6 +127,13 @@ ulb_num2 <- c(4, 6)    # Ajmer division   — Tonk / Niwai
 ulb_num3 <- c(8, 9)    # Bikaner division — Ganganagar / Sadasulshara
 ulb_num4 <- c(6)       # Jaipur division  — Jaipur
 ulb_num5 <- c(3, 4)    # Udaipur division — Chittorgarh / Begun
+
+@a: its fragile. Sure number of districts etc aint gonna change tomorrow but its better to
+be explicit about what numbers 4,6 etc are. We do it setting up an object/table rather than comments.
+
+## example code:
+
+
 
 collapsed_ulb <- list(
   ulb_num1,
